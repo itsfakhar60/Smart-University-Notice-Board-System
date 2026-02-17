@@ -1,0 +1,704 @@
+[2025-08-15 01:03:51] [INFO] Starting notice activation process
+[2025-08-15 01:03:51] [INFO] Current time: 2025-08-15 01:03:51
+[2025-08-15 01:03:51] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-15 01:04:32] [INFO] Starting notice activation process
+[2025-08-15 01:04:32] [INFO] Current time: 2025-08-15 01:04:32
+[2025-08-15 01:04:32] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-15 01:04:32] [INFO] Notice activation process completed successfully
+[2025-08-15 12:26:29] [INFO] Starting notice activation process
+[2025-08-15 12:26:29] [INFO] Current time: 2025-08-15 12:26:29
+[2025-08-15 12:26:29] [INFO] Activated notice: Test Past Notice (ID: 54)
+[2025-08-15 12:26:29] [ERROR] Error in notice activation: Unknown column 'triggered_at' in 'field list'
+[2025-08-15 12:26:29] [INFO] Notice activation process completed successfully
+[2025-08-15 12:26:59] [INFO] Starting notice activation process
+[2025-08-15 12:26:59] [INFO] Current time: 2025-08-15 12:26:59
+[2025-08-15 12:26:59] [INFO] Activated notice: Test Past Notice (ID: 57)
+[2025-08-15 12:26:59] [ERROR] Error in notice activation: Unknown column 'triggered_at' in 'field list'
+[2025-08-15 12:26:59] [INFO] Notice activation process completed successfully
+[2025-08-15 12:28:59] [INFO] Starting notice activation process
+[2025-08-15 12:28:59] [INFO] Current time: 2025-08-15 12:28:59
+[2025-08-15 12:28:59] [INFO] Activated notice: Test Past Notice (ID: 60)
+[2025-08-15 12:28:59] [ERROR] Error in notice activation: Unknown column 'triggered_at' in 'field list'
+[2025-08-15 12:28:59] [INFO] Notice activation process completed successfully
+[2025-08-15 13:07:12] [INFO] Starting notice activation process
+[2025-08-15 13:07:12] [INFO] Current time: 2025-08-15 13:07:12
+[2025-08-15 13:07:12] [INFO] Deactivated notice: s17 (ID: 64)
+[2025-08-15 13:07:12] [ERROR] Error in notice activation: Unknown column 'scheduled_time' in 'field list'
+[2025-08-15 13:07:12] [INFO] Notice activation process completed successfully
+[2025-08-16 10:24:56] [INFO] Starting notice activation process
+[2025-08-16 10:24:56] [INFO] Current time: 2025-08-16 10:24:56
+[2025-08-16 10:24:56] [INFO] Notice 64 has expired, skipping activation
+[2025-08-16 10:24:56] [INFO] Activated notice: Test Past Notice (ID: 71)
+[2025-08-16 10:24:56] [ERROR] Error in notice activation: Unknown column 'triggered_at' in 'field list'
+[2025-08-16 10:24:56] [INFO] Notice activation process completed successfully
+[2025-08-16 10:44:18] [INFO] Starting notice activation process
+[2025-08-16 10:44:18] [INFO] Current time: 2025-08-16 10:44:18
+[2025-08-16 10:44:18] [INFO] Notice 64 has expired, skipping activation
+[2025-08-16 10:44:18] [INFO] Notice 76 has expired, skipping activation
+[2025-08-16 10:44:18] [INFO] Deactivated notice: s18 (ID: 74)
+[2025-08-16 10:44:18] [ERROR] Error in notice activation: Unknown column 'scheduled_time' in 'field list'
+[2025-08-16 10:44:18] [INFO] Notice activation process completed successfully
+[2025-08-16 10:47:59] [INFO] Starting notice activation process
+[2025-08-16 10:47:59] [INFO] Current time: 2025-08-16 10:47:59
+[2025-08-16 10:47:59] [INFO] Notice 64 has expired, skipping activation
+[2025-08-16 10:47:59] [INFO] Notice 74 has expired, skipping activation
+[2025-08-16 10:47:59] [INFO] Notice 76 has expired, skipping activation
+[2025-08-16 10:47:59] [INFO] Notice 77 has expired, skipping activation
+[2025-08-16 10:47:59] [INFO] Deactivated notice: s19 (ID: 75)
+[2025-08-16 10:47:59] [ERROR] Error in notice activation: Unknown column 'scheduled_time' in 'field list'
+[2025-08-16 10:47:59] [INFO] Notice activation process completed successfully
+[2025-08-16 10:48:42] [INFO] Starting notice activation process
+[2025-08-16 10:48:42] [INFO] Current time: 2025-08-16 10:48:42
+[2025-08-16 10:48:42] [INFO] Activated notice: Test Past Notice (ID: 78)
+[2025-08-16 10:48:42] [ERROR] Error in notice activation: Unknown column 'triggered_at' in 'field list'
+[2025-08-16 10:48:42] [INFO] Notice activation process completed successfully
+[2025-08-16 10:57:10] [INFO] Starting notice activation process
+[2025-08-16 10:57:10] [INFO] Current time: 2025-08-16 10:57:10
+[2025-08-16 10:57:10] [INFO] Activated notice: s22 (ID: 81)
+[2025-08-16 10:57:10] [ERROR] Error in notice activation: Unknown column 'triggered_at' in 'field list'
+[2025-08-16 10:57:10] [INFO] Notice activation process completed successfully
+[2025-08-16 11:13:04] [INFO] Starting notice activation process
+[2025-08-16 11:13:04] [INFO] Current time: 2025-08-16 11:13:04
+[2025-08-16 11:13:04] [INFO] Activated notice: s24 (ID: 83)
+[2025-08-16 11:13:04] [ERROR] Error in notice activation: Unknown column 'triggered_at' in 'field list'
+[2025-08-16 11:13:04] [INFO] Notice activation process completed successfully
+[2025-08-16 11:16:15] [INFO] Starting notice activation process
+[2025-08-16 11:16:15] [INFO] Current time: 2025-08-16 11:16:15
+[2025-08-16 11:16:15] [INFO] Notice 84 has expired, skipping activation
+[2025-08-16 11:16:15] [INFO] Activated notice (no end date): s25 (ID: 84)
+[2025-08-16 11:16:15] [ERROR] Error in notice activation: Unknown column 'triggered_at' in 'field list'
+[2025-08-16 11:16:15] [INFO] Notice activation process completed successfully
+[2025-08-16 11:28:08] [INFO] Starting notice activation process
+[2025-08-16 11:28:08] [INFO] Current time: 2025-08-16 11:28:08
+[2025-08-16 11:28:08] [INFO] Deactivated notice: s25 (ID: 84)
+[2025-08-16 11:28:08] [ERROR] Error in notice activation: Unknown column 'scheduled_time' in 'field list'
+[2025-08-16 11:28:08] [INFO] Notice activation process completed successfully
+[2025-08-16 11:30:35] [INFO] Starting notice activation process
+[2025-08-16 11:30:35] [INFO] Current time: 2025-08-16 11:30:35
+[2025-08-16 11:30:35] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:30:35] [INFO] Notice activation process completed successfully
+[2025-08-16 11:07:29] [INFO] Starting notice activation process
+[2025-08-16 11:07:29] [INFO] Current time: 2025-08-16 11:07:29
+[2025-08-16 11:07:29] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:07:29] [INFO] Notice activation process completed successfully
+[2025-08-16 11:21:36] [INFO] Starting notice activation process
+[2025-08-16 11:21:36] [INFO] Current time: 2025-08-16 11:21:36
+[2025-08-16 11:21:36] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:21:36] [INFO] Notice activation process completed successfully
+[2025-08-16 11:24:55] [INFO] Starting notice activation process
+[2025-08-16 11:24:55] [INFO] Current time: 2025-08-16 11:24:55
+[2025-08-16 11:24:55] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:24:55] [INFO] Notice activation process completed successfully
+[2025-08-16 11:25:01] [INFO] Starting notice activation process
+[2025-08-16 11:25:01] [INFO] Current time: 2025-08-16 11:25:01
+[2025-08-16 11:25:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:25:01] [INFO] Notice activation process completed successfully
+[2025-08-16 11:26:00] [INFO] Starting notice activation process
+[2025-08-16 11:26:00] [INFO] Current time: 2025-08-16 11:26:00
+[2025-08-16 11:26:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:26:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:27:00] [INFO] Starting notice activation process
+[2025-08-16 11:27:00] [INFO] Current time: 2025-08-16 11:27:00
+[2025-08-16 11:27:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:27:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:28:00] [INFO] Starting notice activation process
+[2025-08-16 11:28:00] [INFO] Current time: 2025-08-16 11:28:00
+[2025-08-16 11:28:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:28:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:29:00] [INFO] Starting notice activation process
+[2025-08-16 11:29:00] [INFO] Current time: 2025-08-16 11:29:00
+[2025-08-16 11:29:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:29:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:30:00] [INFO] Starting notice activation process
+[2025-08-16 11:30:00] [INFO] Current time: 2025-08-16 11:30:00
+[2025-08-16 11:30:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:30:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:31:00] [INFO] Starting notice activation process
+[2025-08-16 11:31:00] [INFO] Current time: 2025-08-16 11:31:00
+[2025-08-16 11:31:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:31:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:32:00] [INFO] Starting notice activation process
+[2025-08-16 11:32:00] [INFO] Current time: 2025-08-16 11:32:00
+[2025-08-16 11:32:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:32:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:33:00] [INFO] Starting notice activation process
+[2025-08-16 11:33:00] [INFO] Current time: 2025-08-16 11:33:00
+[2025-08-16 11:33:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:33:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:34:00] [INFO] Starting notice activation process
+[2025-08-16 11:34:00] [INFO] Current time: 2025-08-16 11:34:00
+[2025-08-16 11:34:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:34:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:35:00] [INFO] Starting notice activation process
+[2025-08-16 11:35:00] [INFO] Current time: 2025-08-16 11:35:00
+[2025-08-16 11:35:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:35:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:36:00] [INFO] Starting notice activation process
+[2025-08-16 11:36:00] [INFO] Current time: 2025-08-16 11:36:00
+[2025-08-16 11:36:00] [INFO] Activated notice: s27 (ID: 86)
+[2025-08-16 11:36:00] [INFO] Process completed. Activated: 1, Deactivated: 0
+[2025-08-16 11:36:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:37:00] [INFO] Starting notice activation process
+[2025-08-16 11:37:00] [INFO] Current time: 2025-08-16 11:37:00
+[2025-08-16 11:37:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:37:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:38:00] [INFO] Starting notice activation process
+[2025-08-16 11:38:00] [INFO] Current time: 2025-08-16 11:38:00
+[2025-08-16 11:38:00] [INFO] Deactivated notice: s27 (ID: 86)
+[2025-08-16 11:38:00] [INFO] Process completed. Activated: 0, Deactivated: 1
+[2025-08-16 11:38:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:39:00] [INFO] Starting notice activation process
+[2025-08-16 11:39:00] [INFO] Current time: 2025-08-16 11:39:00
+[2025-08-16 11:39:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:39:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:40:00] [INFO] Starting notice activation process
+[2025-08-16 11:40:00] [INFO] Current time: 2025-08-16 11:40:00
+[2025-08-16 11:40:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:40:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:41:00] [INFO] Starting notice activation process
+[2025-08-16 11:41:00] [INFO] Current time: 2025-08-16 11:41:00
+[2025-08-16 11:41:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:41:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:42:00] [INFO] Starting notice activation process
+[2025-08-16 11:42:00] [INFO] Current time: 2025-08-16 11:42:00
+[2025-08-16 11:42:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:42:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:43:01] [INFO] Starting notice activation process
+[2025-08-16 11:43:01] [INFO] Current time: 2025-08-16 11:43:01
+[2025-08-16 11:43:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:43:01] [INFO] Notice activation process completed successfully
+[2025-08-16 11:44:00] [INFO] Starting notice activation process
+[2025-08-16 11:44:00] [INFO] Current time: 2025-08-16 11:44:00
+[2025-08-16 11:44:00] [INFO] Activated notice: s27 (ID: 86)
+[2025-08-16 11:44:00] [INFO] Process completed. Activated: 1, Deactivated: 0
+[2025-08-16 11:44:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:45:00] [INFO] Starting notice activation process
+[2025-08-16 11:45:00] [INFO] Current time: 2025-08-16 11:45:00
+[2025-08-16 11:45:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:45:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:46:00] [INFO] Starting notice activation process
+[2025-08-16 11:46:00] [INFO] Current time: 2025-08-16 11:46:00
+[2025-08-16 11:46:00] [INFO] Deactivated notice: s27 (ID: 86)
+[2025-08-16 11:46:00] [INFO] Process completed. Activated: 0, Deactivated: 1
+[2025-08-16 11:46:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:47:00] [INFO] Starting notice activation process
+[2025-08-16 11:47:00] [INFO] Current time: 2025-08-16 11:47:00
+[2025-08-16 11:47:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:47:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:48:00] [INFO] Starting notice activation process
+[2025-08-16 11:48:00] [INFO] Current time: 2025-08-16 11:48:00
+[2025-08-16 11:48:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:48:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:49:00] [INFO] Starting notice activation process
+[2025-08-16 11:49:00] [INFO] Current time: 2025-08-16 11:49:00
+[2025-08-16 11:49:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:49:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:50:00] [INFO] Starting notice activation process
+[2025-08-16 11:50:00] [INFO] Current time: 2025-08-16 11:50:00
+[2025-08-16 11:50:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:50:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:51:00] [INFO] Starting notice activation process
+[2025-08-16 11:51:00] [INFO] Current time: 2025-08-16 11:51:00
+[2025-08-16 11:51:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:51:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:52:00] [INFO] Starting notice activation process
+[2025-08-16 11:52:00] [INFO] Current time: 2025-08-16 11:52:00
+[2025-08-16 11:52:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:52:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:53:00] [INFO] Starting notice activation process
+[2025-08-16 11:53:00] [INFO] Current time: 2025-08-16 11:53:00
+[2025-08-16 11:53:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:53:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:54:00] [INFO] Starting notice activation process
+[2025-08-16 11:54:00] [INFO] Current time: 2025-08-16 11:54:00
+[2025-08-16 11:54:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:54:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:55:00] [INFO] Starting notice activation process
+[2025-08-16 11:55:00] [INFO] Current time: 2025-08-16 11:55:00
+[2025-08-16 11:55:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-16 11:55:00] [INFO] Notice activation process completed successfully
+[2025-08-16 11:56:00] [INFO] Starting notice activation process
+[2025-08-16 11:56:00] [INFO] Current time: 2025-08-16 11:56:00
+[2025-08-16 11:56:00] [INFO] Activated notice: d1 (ID: 87)
+[2025-08-16 11:56:00] [INFO] Process completed. Activated: 1, Deactivated: 0
+[2025-08-16 11:56:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:33:36] [INFO] Starting notice activation process
+[2025-08-19 21:33:36] [INFO] Current time: 2025-08-19 21:33:36
+[2025-08-19 21:33:36] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:33:36] [INFO] Notice activation process completed successfully
+[2025-08-19 21:37:05] [INFO] Starting notice activation process
+[2025-08-19 21:37:05] [INFO] Current time: 2025-08-19 21:37:05
+[2025-08-19 21:37:05] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:37:05] [INFO] Notice activation process completed successfully
+[2025-08-19 21:38:00] [INFO] Starting notice activation process
+[2025-08-19 21:38:00] [INFO] Current time: 2025-08-19 21:38:00
+[2025-08-19 21:38:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:38:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:39:00] [INFO] Starting notice activation process
+[2025-08-19 21:39:00] [INFO] Current time: 2025-08-19 21:39:00
+[2025-08-19 21:39:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:39:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:40:00] [INFO] Starting notice activation process
+[2025-08-19 21:40:00] [INFO] Current time: 2025-08-19 21:40:00
+[2025-08-19 21:40:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:40:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:41:00] [INFO] Starting notice activation process
+[2025-08-19 21:41:00] [INFO] Current time: 2025-08-19 21:41:00
+[2025-08-19 21:41:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:41:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:42:00] [INFO] Starting notice activation process
+[2025-08-19 21:42:00] [INFO] Current time: 2025-08-19 21:42:00
+[2025-08-19 21:42:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:42:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:43:00] [INFO] Starting notice activation process
+[2025-08-19 21:43:00] [INFO] Current time: 2025-08-19 21:43:00
+[2025-08-19 21:43:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:43:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:44:00] [INFO] Starting notice activation process
+[2025-08-19 21:44:00] [INFO] Current time: 2025-08-19 21:44:00
+[2025-08-19 21:44:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:44:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:45:00] [INFO] Starting notice activation process
+[2025-08-19 21:45:00] [INFO] Current time: 2025-08-19 21:45:00
+[2025-08-19 21:45:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:45:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:46:00] [INFO] Starting notice activation process
+[2025-08-19 21:46:00] [INFO] Current time: 2025-08-19 21:46:00
+[2025-08-19 21:46:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:46:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:47:00] [INFO] Starting notice activation process
+[2025-08-19 21:47:00] [INFO] Current time: 2025-08-19 21:47:00
+[2025-08-19 21:47:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:47:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:48:00] [INFO] Starting notice activation process
+[2025-08-19 21:48:00] [INFO] Current time: 2025-08-19 21:48:00
+[2025-08-19 21:48:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:48:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:49:00] [INFO] Starting notice activation process
+[2025-08-19 21:49:00] [INFO] Current time: 2025-08-19 21:49:00
+[2025-08-19 21:49:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:49:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:50:00] [INFO] Starting notice activation process
+[2025-08-19 21:50:00] [INFO] Current time: 2025-08-19 21:50:00
+[2025-08-19 21:50:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:50:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:51:00] [INFO] Starting notice activation process
+[2025-08-19 21:51:00] [INFO] Current time: 2025-08-19 21:51:00
+[2025-08-19 21:51:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:51:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:52:00] [INFO] Starting notice activation process
+[2025-08-19 21:52:00] [INFO] Current time: 2025-08-19 21:52:00
+[2025-08-19 21:52:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:52:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:53:00] [INFO] Starting notice activation process
+[2025-08-19 21:53:00] [INFO] Current time: 2025-08-19 21:53:00
+[2025-08-19 21:53:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:53:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:54:00] [INFO] Starting notice activation process
+[2025-08-19 21:54:00] [INFO] Current time: 2025-08-19 21:54:00
+[2025-08-19 21:54:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:54:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:55:00] [INFO] Starting notice activation process
+[2025-08-19 21:55:00] [INFO] Current time: 2025-08-19 21:55:00
+[2025-08-19 21:55:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:55:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:56:00] [INFO] Starting notice activation process
+[2025-08-19 21:56:00] [INFO] Current time: 2025-08-19 21:56:00
+[2025-08-19 21:56:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:56:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:57:00] [INFO] Starting notice activation process
+[2025-08-19 21:57:00] [INFO] Current time: 2025-08-19 21:57:00
+[2025-08-19 21:57:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:57:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:58:00] [INFO] Starting notice activation process
+[2025-08-19 21:58:00] [INFO] Current time: 2025-08-19 21:58:00
+[2025-08-19 21:58:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:58:00] [INFO] Notice activation process completed successfully
+[2025-08-19 21:59:00] [INFO] Starting notice activation process
+[2025-08-19 21:59:00] [INFO] Current time: 2025-08-19 21:59:00
+[2025-08-19 21:59:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 21:59:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:00:00] [INFO] Starting notice activation process
+[2025-08-19 22:00:00] [INFO] Current time: 2025-08-19 22:00:00
+[2025-08-19 22:00:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:00:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:01:00] [INFO] Starting notice activation process
+[2025-08-19 22:01:00] [INFO] Current time: 2025-08-19 22:01:00
+[2025-08-19 22:01:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:01:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:02:00] [INFO] Starting notice activation process
+[2025-08-19 22:02:00] [INFO] Current time: 2025-08-19 22:02:00
+[2025-08-19 22:02:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:02:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:03:00] [INFO] Starting notice activation process
+[2025-08-19 22:03:00] [INFO] Current time: 2025-08-19 22:03:00
+[2025-08-19 22:03:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:03:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:04:00] [INFO] Starting notice activation process
+[2025-08-19 22:04:00] [INFO] Current time: 2025-08-19 22:04:00
+[2025-08-19 22:04:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:04:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:05:00] [INFO] Starting notice activation process
+[2025-08-19 22:05:00] [INFO] Current time: 2025-08-19 22:05:00
+[2025-08-19 22:05:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:05:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:06:00] [INFO] Starting notice activation process
+[2025-08-19 22:06:00] [INFO] Current time: 2025-08-19 22:06:00
+[2025-08-19 22:06:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:06:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:07:00] [INFO] Starting notice activation process
+[2025-08-19 22:07:00] [INFO] Current time: 2025-08-19 22:07:00
+[2025-08-19 22:07:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:07:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:08:00] [INFO] Starting notice activation process
+[2025-08-19 22:08:00] [INFO] Current time: 2025-08-19 22:08:00
+[2025-08-19 22:08:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:08:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:09:00] [INFO] Starting notice activation process
+[2025-08-19 22:09:00] [INFO] Current time: 2025-08-19 22:09:00
+[2025-08-19 22:09:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:09:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:10:00] [INFO] Starting notice activation process
+[2025-08-19 22:10:00] [INFO] Current time: 2025-08-19 22:10:00
+[2025-08-19 22:10:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:10:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:11:00] [INFO] Starting notice activation process
+[2025-08-19 22:11:00] [INFO] Current time: 2025-08-19 22:11:00
+[2025-08-19 22:11:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:11:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:12:00] [INFO] Starting notice activation process
+[2025-08-19 22:12:00] [INFO] Current time: 2025-08-19 22:12:00
+[2025-08-19 22:12:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:12:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:13:00] [INFO] Starting notice activation process
+[2025-08-19 22:13:00] [INFO] Current time: 2025-08-19 22:13:00
+[2025-08-19 22:13:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:13:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:14:00] [INFO] Starting notice activation process
+[2025-08-19 22:14:00] [INFO] Current time: 2025-08-19 22:14:00
+[2025-08-19 22:14:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:14:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:15:00] [INFO] Starting notice activation process
+[2025-08-19 22:15:00] [INFO] Current time: 2025-08-19 22:15:00
+[2025-08-19 22:15:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:15:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:16:00] [INFO] Starting notice activation process
+[2025-08-19 22:16:00] [INFO] Current time: 2025-08-19 22:16:00
+[2025-08-19 22:16:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:16:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:17:00] [INFO] Starting notice activation process
+[2025-08-19 22:17:00] [INFO] Current time: 2025-08-19 22:17:00
+[2025-08-19 22:17:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:17:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:18:00] [INFO] Starting notice activation process
+[2025-08-19 22:18:00] [INFO] Current time: 2025-08-19 22:18:00
+[2025-08-19 22:18:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:18:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:19:00] [INFO] Starting notice activation process
+[2025-08-19 22:19:00] [INFO] Current time: 2025-08-19 22:19:00
+[2025-08-19 22:19:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:19:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:20:00] [INFO] Starting notice activation process
+[2025-08-19 22:20:00] [INFO] Current time: 2025-08-19 22:20:00
+[2025-08-19 22:20:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:20:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:21:00] [INFO] Starting notice activation process
+[2025-08-19 22:21:00] [INFO] Current time: 2025-08-19 22:21:00
+[2025-08-19 22:21:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:21:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:22:00] [INFO] Starting notice activation process
+[2025-08-19 22:22:00] [INFO] Current time: 2025-08-19 22:22:00
+[2025-08-19 22:22:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:22:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:23:00] [INFO] Starting notice activation process
+[2025-08-19 22:23:00] [INFO] Current time: 2025-08-19 22:23:00
+[2025-08-19 22:23:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:23:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:24:00] [INFO] Starting notice activation process
+[2025-08-19 22:24:00] [INFO] Current time: 2025-08-19 22:24:00
+[2025-08-19 22:24:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:24:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:25:00] [INFO] Starting notice activation process
+[2025-08-19 22:25:00] [INFO] Current time: 2025-08-19 22:25:00
+[2025-08-19 22:25:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:25:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:26:00] [INFO] Starting notice activation process
+[2025-08-19 22:26:00] [INFO] Current time: 2025-08-19 22:26:00
+[2025-08-19 22:26:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:26:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:27:00] [INFO] Starting notice activation process
+[2025-08-19 22:27:00] [INFO] Current time: 2025-08-19 22:27:00
+[2025-08-19 22:27:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:27:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:28:00] [INFO] Starting notice activation process
+[2025-08-19 22:28:00] [INFO] Current time: 2025-08-19 22:28:00
+[2025-08-19 22:28:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:28:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:29:00] [INFO] Starting notice activation process
+[2025-08-19 22:29:00] [INFO] Current time: 2025-08-19 22:29:00
+[2025-08-19 22:29:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:29:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:30:00] [INFO] Starting notice activation process
+[2025-08-19 22:30:00] [INFO] Current time: 2025-08-19 22:30:00
+[2025-08-19 22:30:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:30:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:31:00] [INFO] Starting notice activation process
+[2025-08-19 22:31:00] [INFO] Current time: 2025-08-19 22:31:00
+[2025-08-19 22:31:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:31:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:32:00] [INFO] Starting notice activation process
+[2025-08-19 22:32:00] [INFO] Current time: 2025-08-19 22:32:00
+[2025-08-19 22:32:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:32:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:33:00] [INFO] Starting notice activation process
+[2025-08-19 22:33:00] [INFO] Current time: 2025-08-19 22:33:00
+[2025-08-19 22:33:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:33:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:34:00] [INFO] Starting notice activation process
+[2025-08-19 22:34:00] [INFO] Current time: 2025-08-19 22:34:00
+[2025-08-19 22:34:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:34:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:35:00] [INFO] Starting notice activation process
+[2025-08-19 22:35:00] [INFO] Current time: 2025-08-19 22:35:00
+[2025-08-19 22:35:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:35:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:36:00] [INFO] Starting notice activation process
+[2025-08-19 22:36:00] [INFO] Current time: 2025-08-19 22:36:00
+[2025-08-19 22:36:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:36:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:37:00] [INFO] Starting notice activation process
+[2025-08-19 22:37:00] [INFO] Current time: 2025-08-19 22:37:00
+[2025-08-19 22:37:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:37:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:38:00] [INFO] Starting notice activation process
+[2025-08-19 22:38:00] [INFO] Current time: 2025-08-19 22:38:00
+[2025-08-19 22:38:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:38:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:39:00] [INFO] Starting notice activation process
+[2025-08-19 22:39:00] [INFO] Current time: 2025-08-19 22:39:00
+[2025-08-19 22:39:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:39:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:40:00] [INFO] Starting notice activation process
+[2025-08-19 22:40:00] [INFO] Current time: 2025-08-19 22:40:00
+[2025-08-19 22:40:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:40:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:41:00] [INFO] Starting notice activation process
+[2025-08-19 22:41:00] [INFO] Current time: 2025-08-19 22:41:00
+[2025-08-19 22:41:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:41:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:42:00] [INFO] Starting notice activation process
+[2025-08-19 22:42:00] [INFO] Current time: 2025-08-19 22:42:00
+[2025-08-19 22:42:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:42:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:43:00] [INFO] Starting notice activation process
+[2025-08-19 22:43:00] [INFO] Current time: 2025-08-19 22:43:00
+[2025-08-19 22:43:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:43:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:44:00] [INFO] Starting notice activation process
+[2025-08-19 22:44:00] [INFO] Current time: 2025-08-19 22:44:00
+[2025-08-19 22:44:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:44:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:45:00] [INFO] Starting notice activation process
+[2025-08-19 22:45:00] [INFO] Current time: 2025-08-19 22:45:00
+[2025-08-19 22:45:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:45:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:46:00] [INFO] Starting notice activation process
+[2025-08-19 22:46:00] [INFO] Current time: 2025-08-19 22:46:00
+[2025-08-19 22:46:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:46:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:47:00] [INFO] Starting notice activation process
+[2025-08-19 22:47:00] [INFO] Current time: 2025-08-19 22:47:00
+[2025-08-19 22:47:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:47:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:48:00] [INFO] Starting notice activation process
+[2025-08-19 22:48:00] [INFO] Current time: 2025-08-19 22:48:00
+[2025-08-19 22:48:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:48:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:49:00] [INFO] Starting notice activation process
+[2025-08-19 22:49:00] [INFO] Current time: 2025-08-19 22:49:00
+[2025-08-19 22:49:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:49:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:50:00] [INFO] Starting notice activation process
+[2025-08-19 22:50:00] [INFO] Current time: 2025-08-19 22:50:00
+[2025-08-19 22:50:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:50:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:51:00] [INFO] Starting notice activation process
+[2025-08-19 22:51:00] [INFO] Current time: 2025-08-19 22:51:00
+[2025-08-19 22:51:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:51:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:52:00] [INFO] Starting notice activation process
+[2025-08-19 22:52:00] [INFO] Current time: 2025-08-19 22:52:00
+[2025-08-19 22:52:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:52:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:53:00] [INFO] Starting notice activation process
+[2025-08-19 22:53:00] [INFO] Current time: 2025-08-19 22:53:00
+[2025-08-19 22:53:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:53:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:54:00] [INFO] Starting notice activation process
+[2025-08-19 22:54:00] [INFO] Current time: 2025-08-19 22:54:00
+[2025-08-19 22:54:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:54:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:55:00] [INFO] Starting notice activation process
+[2025-08-19 22:55:00] [INFO] Current time: 2025-08-19 22:55:00
+[2025-08-19 22:55:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:55:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:56:00] [INFO] Starting notice activation process
+[2025-08-19 22:56:00] [INFO] Current time: 2025-08-19 22:56:00
+[2025-08-19 22:56:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:56:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:57:00] [INFO] Starting notice activation process
+[2025-08-19 22:57:00] [INFO] Current time: 2025-08-19 22:57:00
+[2025-08-19 22:57:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:57:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:58:00] [INFO] Starting notice activation process
+[2025-08-19 22:58:00] [INFO] Current time: 2025-08-19 22:58:00
+[2025-08-19 22:58:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:58:00] [INFO] Notice activation process completed successfully
+[2025-08-19 22:59:00] [INFO] Starting notice activation process
+[2025-08-19 22:59:00] [INFO] Current time: 2025-08-19 22:59:00
+[2025-08-19 22:59:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 22:59:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:00:00] [INFO] Starting notice activation process
+[2025-08-19 23:00:00] [INFO] Current time: 2025-08-19 23:00:00
+[2025-08-19 23:00:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:00:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:01:00] [INFO] Starting notice activation process
+[2025-08-19 23:01:00] [INFO] Current time: 2025-08-19 23:01:00
+[2025-08-19 23:01:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:01:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:02:00] [INFO] Starting notice activation process
+[2025-08-19 23:02:00] [INFO] Current time: 2025-08-19 23:02:00
+[2025-08-19 23:02:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:02:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:03:00] [INFO] Starting notice activation process
+[2025-08-19 23:03:00] [INFO] Current time: 2025-08-19 23:03:00
+[2025-08-19 23:03:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:03:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:04:00] [INFO] Starting notice activation process
+[2025-08-19 23:04:00] [INFO] Current time: 2025-08-19 23:04:00
+[2025-08-19 23:04:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:04:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:05:00] [INFO] Starting notice activation process
+[2025-08-19 23:05:00] [INFO] Current time: 2025-08-19 23:05:00
+[2025-08-19 23:05:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:05:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:06:00] [INFO] Starting notice activation process
+[2025-08-19 23:06:00] [INFO] Current time: 2025-08-19 23:06:00
+[2025-08-19 23:06:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:06:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:07:00] [INFO] Starting notice activation process
+[2025-08-19 23:07:00] [INFO] Current time: 2025-08-19 23:07:00
+[2025-08-19 23:07:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:07:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:08:00] [INFO] Starting notice activation process
+[2025-08-19 23:08:00] [INFO] Current time: 2025-08-19 23:08:00
+[2025-08-19 23:08:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:08:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:09:00] [INFO] Starting notice activation process
+[2025-08-19 23:09:00] [INFO] Current time: 2025-08-19 23:09:00
+[2025-08-19 23:09:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:09:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:10:00] [INFO] Starting notice activation process
+[2025-08-19 23:10:00] [INFO] Current time: 2025-08-19 23:10:00
+[2025-08-19 23:10:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:10:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:11:00] [INFO] Starting notice activation process
+[2025-08-19 23:11:00] [INFO] Current time: 2025-08-19 23:11:00
+[2025-08-19 23:11:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:11:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:12:01] [INFO] Starting notice activation process
+[2025-08-19 23:12:01] [INFO] Current time: 2025-08-19 23:12:01
+[2025-08-19 23:12:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:12:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:13:01] [INFO] Starting notice activation process
+[2025-08-19 23:13:01] [INFO] Current time: 2025-08-19 23:13:01
+[2025-08-19 23:13:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:13:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:14:01] [INFO] Starting notice activation process
+[2025-08-19 23:14:01] [INFO] Current time: 2025-08-19 23:14:01
+[2025-08-19 23:14:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:14:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:15:01] [INFO] Starting notice activation process
+[2025-08-19 23:15:01] [INFO] Current time: 2025-08-19 23:15:01
+[2025-08-19 23:15:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:15:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:16:01] [INFO] Starting notice activation process
+[2025-08-19 23:16:01] [INFO] Current time: 2025-08-19 23:16:01
+[2025-08-19 23:16:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:16:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:17:01] [INFO] Starting notice activation process
+[2025-08-19 23:17:01] [INFO] Current time: 2025-08-19 23:17:01
+[2025-08-19 23:17:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:17:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:18:01] [INFO] Starting notice activation process
+[2025-08-19 23:18:01] [INFO] Current time: 2025-08-19 23:18:01
+[2025-08-19 23:18:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:18:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:19:01] [INFO] Starting notice activation process
+[2025-08-19 23:19:01] [INFO] Current time: 2025-08-19 23:19:01
+[2025-08-19 23:19:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:19:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:20:01] [INFO] Starting notice activation process
+[2025-08-19 23:20:01] [INFO] Current time: 2025-08-19 23:20:01
+[2025-08-19 23:20:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:20:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:21:01] [INFO] Starting notice activation process
+[2025-08-19 23:21:01] [INFO] Current time: 2025-08-19 23:21:01
+[2025-08-19 23:21:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:21:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:22:01] [INFO] Starting notice activation process
+[2025-08-19 23:22:01] [INFO] Current time: 2025-08-19 23:22:01
+[2025-08-19 23:22:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:22:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:23:01] [INFO] Starting notice activation process
+[2025-08-19 23:23:01] [INFO] Current time: 2025-08-19 23:23:01
+[2025-08-19 23:23:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:23:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:24:01] [INFO] Starting notice activation process
+[2025-08-19 23:24:01] [INFO] Current time: 2025-08-19 23:24:01
+[2025-08-19 23:24:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:24:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:25:01] [INFO] Starting notice activation process
+[2025-08-19 23:25:01] [INFO] Current time: 2025-08-19 23:25:01
+[2025-08-19 23:25:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:25:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:26:01] [INFO] Starting notice activation process
+[2025-08-19 23:26:01] [INFO] Current time: 2025-08-19 23:26:01
+[2025-08-19 23:26:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:26:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:27:01] [INFO] Starting notice activation process
+[2025-08-19 23:27:01] [INFO] Current time: 2025-08-19 23:27:01
+[2025-08-19 23:27:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:27:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:28:01] [INFO] Starting notice activation process
+[2025-08-19 23:28:01] [INFO] Current time: 2025-08-19 23:28:01
+[2025-08-19 23:28:01] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:28:01] [INFO] Notice activation process completed successfully
+[2025-08-19 23:29:00] [INFO] Starting notice activation process
+[2025-08-19 23:29:00] [INFO] Current time: 2025-08-19 23:29:00
+[2025-08-19 23:29:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:29:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:30:00] [INFO] Starting notice activation process
+[2025-08-19 23:30:00] [INFO] Current time: 2025-08-19 23:30:00
+[2025-08-19 23:30:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:30:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:31:00] [INFO] Starting notice activation process
+[2025-08-19 23:31:00] [INFO] Current time: 2025-08-19 23:31:00
+[2025-08-19 23:31:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:31:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:32:00] [INFO] Starting notice activation process
+[2025-08-19 23:32:00] [INFO] Current time: 2025-08-19 23:32:00
+[2025-08-19 23:32:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:32:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:33:00] [INFO] Starting notice activation process
+[2025-08-19 23:33:00] [INFO] Current time: 2025-08-19 23:33:00
+[2025-08-19 23:33:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:33:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:34:00] [INFO] Starting notice activation process
+[2025-08-19 23:34:00] [INFO] Current time: 2025-08-19 23:34:00
+[2025-08-19 23:34:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:34:00] [INFO] Notice activation process completed successfully
+[2025-08-19 23:35:00] [INFO] Starting notice activation process
+[2025-08-19 23:35:00] [INFO] Current time: 2025-08-19 23:35:00
+[2025-08-19 23:35:00] [INFO] Process completed. Activated: 0, Deactivated: 0
+[2025-08-19 23:35:00] [INFO] Notice activation process completed successfully

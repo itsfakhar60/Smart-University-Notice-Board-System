@@ -1,0 +1,148 @@
+/**
+ * Profile CSS Styles
+ * Custom styles for profile and account management pages
+ */
+
+/* Profile card styling */
+.profile-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 5px solid #f8f9fa;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+    padding: 15px 20px;
+}
+
+.card-footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #e9ecef;
+    padding: 15px 20px;
+}
+
+/* Form styling */
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.input-group-text {
+    cursor: pointer;
+}
+
+.toggle-password:hover {
+    color: #007bff;
+}
+
+/* Badge styling */
+.badge {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* Statistics cards */
+.card-body h3 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* Recent activity list */
+.list-group-item-action:hover {
+    background-color: #f8f9fa;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .profile-image {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .card-body h3 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Password strength indicator */
+.password-strength {
+    height: 5px;
+    margin-top: 5px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.strength-weak {
+    background-color: #dc3545;
+    width: 30%;
+}
+
+.strength-medium {
+    background-color: #ffc107;
+    width: 60%;
+}
+
+.strength-strong {
+    background-color: #28a745;
+    width: 100%;
+}
+
+/* Profile action buttons */
+.profile-actions .btn {
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    font-weight: 500;
+}
+
+/* Notice list styling */
+.notice-item {
+    border-left: 4px solid #007bff;
+    transition: all 0.2s ease;
+}
+
+.notice-item.global {
+    border-left-color: #28a745;
+}
+
+.notice-item:hover {
+    background-color: #f8f9fa;
+}
+
+.notice-date {
+    font-size: 0.8rem;
+    color: #6c757d;
+}
+
+/* Department badge colors */
+.department-badge {
+    background-color: #6610f2;
+}
+
+/* User role badges */
+.role-admin {
+    background-color: #dc3545;
+}
+
+.role-hod {
+    background-color: #fd7e14;
+}
+
+.role-student {
+    background-color: #20c997;
+}

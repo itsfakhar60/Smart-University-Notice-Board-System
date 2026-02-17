@@ -1,0 +1,64 @@
+/**
+ * Avatar CSS for Notice Board System
+ * Provides styling for user avatars when image files are not available
+ */
+
+/* Base avatar styling */
+.avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    width: 100px;
+    height: 100px;
+    font-size: 40px;
+    margin: 0 auto;
+}
+
+/* Role-specific avatar colors */
+.avatar-admin {
+    background: linear-gradient(135deg, #4062FF, #1E3FCC);
+}
+
+.avatar-hod {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+}
+
+.avatar-student {
+    background: linear-gradient(135deg, #fd7e14, #dc6502);
+}
+
+/* Avatar sizes */
+.avatar-sm {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+}
+
+.avatar-md {
+    width: 60px;
+    height: 60px;
+    font-size: 24px;
+}
+
+.avatar-lg {
+    width: 120px;
+    height: 120px;
+    font-size: 48px;
+}
+
+/* Profile page avatar */
+.profile-image.avatar {
+    width: 150px;
+    height: 150px;
+    font-size: 60px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Sidebar avatar */
+.sidebar .avatar {
+    margin-bottom: 15px;
+}
